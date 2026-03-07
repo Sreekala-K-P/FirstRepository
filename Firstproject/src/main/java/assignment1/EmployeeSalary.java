@@ -6,6 +6,8 @@ public abstract class EmployeeSalary {
 	double paymentperhour;
 	int workinghour;
 	
-	public abstract double calculatesalary();
-
+	public abstract double calculatesalary(double salary,int workinghour);
+	
+	public abstract double FullTimeEmployee(double paymentperhour);
+	
 }
